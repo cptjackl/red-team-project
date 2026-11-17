@@ -1,0 +1,532 @@
+# Translation template for Retro Restoration.
+msgid ""
+msgstr ""
+"Project-Id-Version: Retro Restoration 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-17 13:37-0500\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: retro-restoration\n"
+
+#: theme/comments.php:16
+#, php-format
+msgid "%1$s Comment"
+msgid_plural "%1$s Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: theme/comments.php:37
+msgid "Comments are closed."
+msgstr ""
+
+#: theme/comments.php:41
+msgid "Leave a Comment"
+msgstr ""
+
+#: theme/footer.php:14
+msgid "Footer navigation"
+msgstr ""
+
+#: theme/footer.php:30
+msgid "Footer social links"
+msgstr ""
+
+#: theme/front-page.php:28 theme/page-templates/template-articles.php:26
+#: theme/inc/menus.php:109
+msgid "Articles"
+msgstr ""
+
+#: theme/front-page.php:32 theme/inc/menus.php:57
+msgid "Reviews"
+msgstr ""
+
+#: theme/front-page.php:36 theme/inc/menus.php:56
+msgid "Tutorials"
+msgstr ""
+
+#: theme/front-page.php:43
+msgid "Recent posts spotlight"
+msgstr ""
+
+#: theme/front-page.php:45
+msgid "Recent Posts"
+msgstr ""
+
+#: theme/front-page.php:54
+msgid "Blog"
+msgstr ""
+
+#: theme/front-page.php:67
+msgid "ago"
+msgstr ""
+
+#: theme/front-page.php:92
+msgid "Add a few posts to build your homepage spotlight."
+msgstr ""
+
+#: theme/front-page.php:96
+msgid "Recent videos"
+msgstr ""
+
+#: theme/front-page.php:98
+msgid "Recent Videos"
+msgstr ""
+
+#: theme/front-page.php:115
+msgid "Add posts tagged video to populate this section."
+msgstr ""
+
+#: theme/front-page.php:120
+msgid "Topic columns"
+msgstr ""
+
+#: theme/front-page.php:153
+msgid "No posts yet."
+msgstr ""
+
+#: theme/header.php:22
+msgid "Primary navigation"
+msgstr ""
+
+#: theme/header.php:36
+msgid "Social links"
+msgstr ""
+
+#: theme/header.php:37
+msgid "Account"
+msgstr ""
+
+#: theme/header.php:39
+msgid "Discord"
+msgstr ""
+
+#: theme/index.php:32
+msgid "Post archive"
+msgstr ""
+
+#: theme/index.php:40
+msgid "Archive pagination"
+msgstr ""
+
+#: theme/index.php:41
+msgid "Newer posts"
+msgstr ""
+
+#: theme/index.php:42
+msgid "Older posts"
+msgstr ""
+
+#: theme/index.php:45 theme/template-parts/sections/post-grid.php:9
+msgid "No posts found."
+msgstr ""
+
+#: theme/page-cart.php:14
+msgid "Review items before checkout."
+msgstr ""
+
+#: theme/page-cart.php:21
+msgid ""
+"WooCommerce cart shortcode is unavailable. Activate WooCommerce to display "
+"the cart."
+msgstr ""
+
+#: theme/page-checkout.php:14
+msgid "Complete your order with secure billing and shipping details."
+msgstr ""
+
+#: theme/page-checkout.php:21
+msgid ""
+"WooCommerce checkout is unavailable. Activate WooCommerce to display the "
+"checkout form."
+msgstr ""
+
+#: theme/page-templates/template-articles.php:27
+msgid "Long-form posts designed for focused reading."
+msgstr ""
+
+#: theme/page-templates/template-articles.php:31
+msgid "Article reading feed"
+msgstr ""
+
+#: theme/page-templates/template-articles.php:46
+msgid "Articles pagination"
+msgstr ""
+
+#: theme/page-templates/template-articles.php:47
+msgid "Newer articles"
+msgstr ""
+
+#: theme/page-templates/template-articles.php:48
+msgid "Older articles"
+msgstr ""
+
+#: theme/page-templates/template-articles.php:51
+msgid "No articles found. Add posts with the article tag."
+msgstr ""
+
+#: theme/page-templates/template-consoles.php:23 theme/inc/menus.php:62
+msgid "Consoles"
+msgstr ""
+
+#: theme/page-templates/template-consoles.php:24
+msgid "Stories, guides, and restoration posts focused on game consoles."
+msgstr ""
+
+#: theme/page-templates/template-consoles.php:28
+msgid "Console Posts"
+msgstr ""
+
+#: theme/page-templates/template-consoles.php:30
+msgid "No console posts yet. Add posts to the Consoles category."
+msgstr ""
+
+#: theme/page-templates/template-featured.php:23 theme/inc/menus.php:54
+msgid "Featured"
+msgstr ""
+
+#: theme/page-templates/template-featured.php:24
+msgid "Highlights and editor picks from the blog."
+msgstr ""
+
+#: theme/page-templates/template-featured.php:28
+msgid "Featured Posts"
+msgstr ""
+
+#: theme/page-templates/template-featured.php:30
+msgid "No featured posts yet."
+msgstr ""
+
+#: theme/page-templates/template-my-account.php:15
+msgid "My Account"
+msgstr ""
+
+#: theme/page-templates/template-my-account.php:16
+msgid ""
+"Manage your profile, orders, addresses, and account settings from one place."
+msgstr ""
+
+#: theme/page-templates/template-my-account.php:32
+msgid "Account functionality is not available"
+msgstr ""
+
+#: theme/page-templates/template-my-account.php:33
+msgid ""
+"WooCommerce is required to display the account dashboard. Install and "
+"activate WooCommerce, then set this page as your My Account page."
+msgstr ""
+
+#: theme/page-templates/template-privacy-policy-starter.php:32
+msgid "Privacy Policy"
+msgstr ""
+
+#: theme/page-templates/template-privacy-policy-starter.php:33
+msgid "No published post with the \"privacy\" tag was found."
+msgstr ""
+
+#: theme/page-templates/template-refund-returns-starter.php:32
+msgid "Refund & Returns Policy"
+msgstr ""
+
+#: theme/page-templates/template-refund-returns-starter.php:33
+msgid "No published post with the \"refund\" tag was found."
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:15
+msgid "Return Policy"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:16
+msgid ""
+"Our straightforward return policy ensures your satisfaction with every "
+"purchase."
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:21
+msgid "Return Window"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:22
+msgid ""
+"You have 30 days from the date of purchase to initiate a return. Items must "
+"be in their original condition and packaging."
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:26
+msgid "Eligible Items"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:27
+msgid "Most items are eligible for return, with some exceptions:"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:29
+msgid "Custom or personalized items"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:30
+msgid "Digital downloads and software"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:31
+msgid "Items damaged due to misuse or normal wear"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:32
+msgid "Perishable goods"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:37
+msgid "Return Process"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:38
+msgid "To start a return:"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:40
+msgid "Contact our customer service team"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:41
+msgid "Receive a return authorization number"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:42
+msgid "Package the item securely with all original materials"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:43
+msgid "Ship to the provided return address"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:48
+msgid "Refunds & Exchanges"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:49
+msgid "Once your return is received and inspected:"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:51
+msgid "Refunds are processed within 5-7 business days"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:52
+msgid "Original payment method will be refunded"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:53
+msgid "Exchanges are available for different sizes/colors"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:54
+msgid "Store credit is available as an alternative option"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:59
+msgid "Shipping Costs"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:60
+msgid ""
+"Return shipping costs are the responsibility of the customer, unless the "
+"item arrived damaged or defective."
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:64
+msgid "Contact Information"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:65
+msgid "Questions about returns? Contact our team:"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:66
+msgid "Email:"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:67
+msgid "Phone:"
+msgstr ""
+
+#: theme/page-templates/template-return-policy.php:68
+msgid "Hours:"
+msgstr ""
+
+#: theme/page-templates/template-videos.php:23 theme/inc/menus.php:108
+msgid "Videos"
+msgstr ""
+
+#: theme/page-templates/template-videos.php:24
+msgid "Latest video content and behind-the-scenes updates."
+msgstr ""
+
+#: theme/page-templates/template-videos.php:28
+msgid "Video Posts"
+msgstr ""
+
+#: theme/page-templates/template-videos.php:30
+msgid "No video posts yet. Add posts tagged video."
+msgstr ""
+
+#: theme/single.php:13
+msgid "Article post"
+msgstr ""
+
+#: theme/single.php:27
+msgid "Post pages"
+msgstr ""
+
+#: theme/single.php:44
+msgid "Post content"
+msgstr ""
+
+#: theme/single.php:70
+msgid "Post not found."
+msgstr ""
+
+#: theme/template-parts/comments/comment-card.php:38
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: theme/template-parts/comments/comment-card.php:47
+msgid "Reply"
+msgstr ""
+
+#: theme/template-parts/comments/comment-card.php:50
+msgid "Edit"
+msgstr ""
+
+#: theme/template-parts/content/post-sidebar.php:13
+msgid "Post details"
+msgstr ""
+
+#: theme/template-parts/content/post-sidebar.php:14
+msgid "Post Details"
+msgstr ""
+
+#: theme/template-parts/content/post-sidebar.php:21
+msgid "Category"
+msgstr ""
+
+#: theme/template-parts/content/post-sidebar.php:22
+msgid "Uncategorized"
+msgstr ""
+
+#: theme/template-parts/content/post-sidebar.php:25
+msgid "Tags"
+msgstr ""
+
+#: theme/template-parts/content/post-sidebar.php:26
+msgid "No tags"
+msgstr ""
+
+#: theme/template-parts/sections/hero.php:9
+msgid "Retro Restoration"
+msgstr ""
+
+#: theme/template-parts/sections/post-grid.php:13
+msgid "Posts"
+msgstr ""
+
+#: theme/woocommerce/archive-product.php:12
+msgid "Browse products, parts, and restoration picks from the workshop."
+msgstr ""
+
+#: theme/woocommerce/archive-product.php:15
+msgid "Shop archive"
+msgstr ""
+
+#: theme/inc/setup.php:16
+msgid "Header Menu"
+msgstr ""
+
+#: theme/inc/setup.php:17
+msgid "Footer Menu"
+msgstr ""
+
+#: theme/inc/customizer.php:15
+msgid "Social Links"
+msgstr ""
+
+#: theme/inc/customizer.php:20
+msgid "Facebook URL"
+msgstr ""
+
+#: theme/inc/customizer.php:21
+msgid "X URL"
+msgstr ""
+
+#: theme/inc/customizer.php:22
+msgid "Instagram URL"
+msgstr ""
+
+#: theme/inc/customizer.php:23
+msgid "Discord URL"
+msgstr ""
+
+#: theme/inc/customizer.php:24
+msgid "YouTube URL"
+msgstr ""
+
+#: theme/inc/customizer.php:49
+msgid "Facebook"
+msgstr ""
+
+#: theme/inc/customizer.php:53
+msgid "X"
+msgstr ""
+
+#: theme/inc/customizer.php:57
+msgid "Instagram"
+msgstr ""
+
+#: theme/inc/customizer.php:61
+msgid "YouTube"
+msgstr ""
+
+#: theme/inc/menus.php:41
+msgid "Dashboard"
+msgstr ""
+
+#: theme/inc/menus.php:42
+msgid "Orders"
+msgstr ""
+
+#: theme/inc/menus.php:43
+msgid "Downloads"
+msgstr ""
+
+#: theme/inc/menus.php:44
+msgid "Addresses"
+msgstr ""
+
+#: theme/inc/menus.php:45
+msgid "Account details"
+msgstr ""
+
+#: theme/inc/menus.php:46
+msgid "Refund policy"
+msgstr ""
+
+#: theme/inc/menus.php:47
+msgid "Privacy policy"
+msgstr ""
+
+#: theme/inc/menus.php:48
+msgid "Log out"
+msgstr ""
+
+#: theme/inc/menus.php:102
+msgid "Browse categories"
+msgstr ""
+
+#: theme/inc/menus.php:110
+msgid "Shop"
+msgstr ""
